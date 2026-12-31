@@ -13,15 +13,9 @@ relevant side effects. Tests and reviews complement this check.
 5. Stop task-created processes and remove clean integrated temporary branches
    and worktrees. Preserve dirty, unmerged, and other-owned work.
 
-Use [the shared PR guide](https://github.com/leojkwan/everything/blob/main/packages/host/references/pull-requests.md)
-to explain the result and link long evidence. Use the
-[default template](../pull_request_template.md) when opening a PR. A small
-change needs no second evidence template, process record, or review gate.
+Use the [default PR template](../pull_request_template.md) to summarize what
+changed, what ran, and what remains unverified. A small change needs no second
+evidence template, process record, or review gate.
 
-The accepting source owner coordinates verification and integration. One
-writer owns each shared scope. Optional memory is available for context and
-does not replace the repository or block a checked merge.
-
-When repeated verification needs a reusable skill, use pstack's existing
-`create-verification-skill` or `maintain-verification-skill`. Verify that the
-intended host discovers the skill before claiming it is installed or used.
+See [review and merge guidance](code-review.md) for how checks and reviews
+interact with merging.
